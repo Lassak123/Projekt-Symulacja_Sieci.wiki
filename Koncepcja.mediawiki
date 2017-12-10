@@ -31,3 +31,9 @@ Welcome to the Projekt-Symulacja_Sieci wiki!
 
 == PRODUCT ==
 -id
+== LINK ==
+-enum in
+-int idin
+-enum out
+-int id out
+-double probability
